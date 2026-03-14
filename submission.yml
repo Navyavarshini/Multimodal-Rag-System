@@ -1,0 +1,15 @@
+version: 1
+
+setup:
+  - python -m venv venv
+  - source venv/bin/activate || venv\Scripts\activate
+  - pip install -r requirements.txt
+
+tests:
+  - pytest
+
+evaluation:
+  - python evaluation.py
+
+run:
+  - docker-compose up --build

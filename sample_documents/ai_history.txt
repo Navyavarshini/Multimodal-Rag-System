@@ -1,0 +1,5 @@
+Artificial Intelligence started in the 1950s with symbolic reasoning systems.
+
+Modern AI is powered by deep learning models and transformer architectures.
+
+AI is now used in healthcare, finance, and autonomous systems.

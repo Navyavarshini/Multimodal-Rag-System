@@ -1,0 +1,5 @@
+Retrieval Augmented Generation (RAG) combines retrieval systems with large language models.
+
+The retriever finds relevant documents while the generator produces answers.
+
+RAG improves factual accuracy and reduces hallucination.

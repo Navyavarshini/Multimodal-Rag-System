@@ -1,0 +1,1 @@
+The transformer architecture relies on attention mechanisms instead of recurrent networks.

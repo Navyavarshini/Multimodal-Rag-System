@@ -1,0 +1,5 @@
+The Transformer architecture was introduced in the paper "Attention Is All You Need".
+
+Transformers use self-attention mechanisms to process sequences in parallel.
+
+They replaced recurrent neural networks in many NLP tasks.
